@@ -2,7 +2,7 @@
  * Entry point: runs every scenario against a seeded, running app, prints a
  * report, writes it as JSON, and fails when a deterministic budget is exceeded.
  *
- * Usage (normally via `npm run perf`, which brings the stack up first):
+ * Usage (normally via `./scripts/perf.sh`, which brings the stack up first):
  *   ts-node -T perf/run.ts [--filter <substring>] [--json <path>]
  */
 import { writeFileSync } from 'node:fs'

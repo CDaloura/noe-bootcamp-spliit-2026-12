@@ -19,7 +19,7 @@
  * (and, for the group-scaled term, at 5/10/20 groups) and then given ~8-10%
  * headroom, so an incidental change like a longer participant name does not
  * fail the build but a structural change does. To re-baseline after an
- * intentional change, run `npm run perf` and take the figures the report prints.
+ * intentional change, run `./scripts/perf.sh` and take the figures the report prints.
  */
 import {
   LARGE_GROUP,

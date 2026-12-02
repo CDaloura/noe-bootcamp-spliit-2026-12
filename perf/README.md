@@ -10,7 +10,7 @@ gets quietly worse.
 ## Running it
 
 ```sh
-npm run perf
+./scripts/perf.sh
 ```
 
 That builds an image from the checkout, starts it with a throwaway Postgres,
@@ -19,18 +19,18 @@ seeds the dataset, benchmarks, prints a report, and tears everything down.
 While iterating, keep the stack up between runs:
 
 ```sh
-npm run perf:up      # build and start
-npm run perf:seed    # (re)seed
-npm run perf:bench   # benchmark; repeat as often as you like
-npm run perf:bench -- --filter view-group
-npm run perf:down
+./scripts/perf.sh up      # build and start
+./scripts/perf.sh seed    # (re)seed
+./scripts/perf.sh bench   # benchmark; repeat as often as you like
+./scripts/perf.sh bench --filter view-group
+./scripts/perf.sh down
 ```
 
 Sizing and sampling come from environment variables — see `config.ts` for the
 full list and defaults:
 
 ```sh
-PERF_LARGE_GROUP_EXPENSES=10000 PERF_ITERATIONS=50 npm run perf
+PERF_LARGE_GROUP_EXPENSES=10000 PERF_ITERATIONS=50 ./scripts/perf.sh
 ```
 
 ## What it measures

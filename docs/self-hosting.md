@@ -10,9 +10,9 @@ PostgreSQL and no account anywhere.
 
 ## Run in a container
 
-1. Run `npm run build-image` to build the docker image from the Dockerfile
+1. Run `./scripts/build-image.sh` to build the docker image from the Dockerfile
 2. Copy the file `container.env.example` as `container.env`
-3. Run `npm run start-container` to start the postgres and the spliit2 containers
+3. Run `docker compose --env-file container.env up` to start the postgres and the spliit2 containers
 4. You can access the app by browsing to http://localhost:3000
 
 ## Run with Docker compose

@@ -197,7 +197,7 @@ keeps the inherited warnings out of the way. `npm run lint` still shows them.
 `npx jest --watch` reruns the suite on every save — the fastest way to work a failing
 test back to green.
 
-`npm run e2e` drives the built container with Playwright, so it needs Docker and a
+`./scripts/e2e.sh` drives the built container with Playwright, so it needs Docker and a
 free port; it is not part of the normal loop. See
 [docs/self-hosting.md](docs/self-hosting.md) for the container setup it relies on.
 
