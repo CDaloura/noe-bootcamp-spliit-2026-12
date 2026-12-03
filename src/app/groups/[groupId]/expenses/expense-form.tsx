@@ -963,7 +963,7 @@ export function ExpenseForm({
                     <SelectContent>
                       {group.participants.map(({ id, name }) => (
                         <SelectItem key={id} value={id}>
-                          {name}
+                          {id === activeUserId ? t('you', { name }) : name}
                         </SelectItem>
                       ))}
                     </SelectContent>
@@ -1141,7 +1141,9 @@ export function ExpenseForm({
                                 />
                               </FormControl>
                               <FormLabel className="text-sm font-normal flex-1">
-                                {name}
+                                {id === activeUserId
+                                  ? t('you', { name })
+                                  : name}
                                 {isSelected &&
                                   !form.watch('isReimbursement') && (
                                     <span className="text-muted-foreground ml-2">

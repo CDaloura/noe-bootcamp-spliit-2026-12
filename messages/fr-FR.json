@@ -131,6 +131,7 @@
     }
   },
   "ExpenseForm": {
+    "you": "{name} (vous)",
     "Income": {
       "create": "Créer un revenu",
       "edit": "Modifier le revenu",
