@@ -1,10 +1,12 @@
 'use client'
 import { AddGroupByUrlButton } from '@/app/groups/add-group-by-url-button'
 import {
+  GroupCreationDate,
   RecentGroups,
   getArchivedGroups,
   getRecentGroups,
   getStarredGroups,
+  sortGroupsByNewest,
 } from '@/app/groups/recent-groups-helpers'
 import { Button } from '@/components/ui/button'
 import { getGroups } from '@/lib/api'
@@ -36,10 +38,12 @@ export type RecentGroupsState =
 
 function sortGroups({
   groups,
+  groupDetails,
   starredGroups,
   archivedGroups,
 }: {
   groups: RecentGroups
+  groupDetails: GroupCreationDate[]
   starredGroups: string[]
   archivedGroups: string[]
 }) {
@@ -56,9 +60,9 @@ function sortGroups({
     }
   }
   return {
-    starredGroupInfo,
-    groupInfo,
-    archivedGroupInfo,
+    starredGroupInfo: sortGroupsByNewest(starredGroupInfo, groupDetails),
+    groupInfo: sortGroupsByNewest(groupInfo, groupDetails),
+    archivedGroupInfo: sortGroupsByNewest(archivedGroupInfo, groupDetails),
   }
 }
 
@@ -139,6 +143,7 @@ function RecentGroupList_({
 
   const { starredGroupInfo, groupInfo, archivedGroupInfo } = sortGroups({
     groups,
+    groupDetails: data.groups,
     starredGroups,
     archivedGroups,
   })

@@ -26,6 +26,29 @@ export function getRecentGroups() {
   return parseResult.success ? parseResult.data : []
 }
 
+export type GroupCreationDate = { id: string; createdAt: string }
+
+/**
+ * Orders groups from the most recently created to the oldest. The stored order
+ * follows the last visit, so it moves every time a group is opened. Groups
+ * without details yet go last, in their stored order; ties keep stored order.
+ */
+export function sortGroupsByNewest<T extends { id: string }>(
+  groups: T[],
+  details: GroupCreationDate[],
+): T[] {
+  const createdAtById = new Map(
+    details.map((detail) => [detail.id, Date.parse(detail.createdAt)]),
+  )
+  return [...groups].sort((a, b) => {
+    const aTime = createdAtById.get(a.id)
+    const bTime = createdAtById.get(b.id)
+    if (aTime === undefined) return bTime === undefined ? 0 : 1
+    if (bTime === undefined) return -1
+    return bTime - aTime
+  })
+}
+
 export function saveRecentGroup(group: RecentGroup) {
   const recentGroups = getRecentGroups()
   localStorage.setItem(
