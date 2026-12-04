@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Photos et illustrations</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>body{margin:0}</style>
+</helmet>
+<div style="width:100%;line-height:0">
+
+<sc-if value="{{ isLisbonne }}" hint-placeholder-val="{{ false }}">
+<div style="position:relative;overflow:hidden;width:100%;height:{{ h }};background:#292524">
+<img class="photo" src="../photos/lisbonne.jpg" alt="Un tramway de la ligne 28 de nuit à Lisbonne" style="display:block;width:100%;height:100%;object-fit:cover;object-position:center 60%">
+<sc-if value="{{ showCredit }}" hint-placeholder-val="{{ true }}"><span style="position:absolute;right:6px;bottom:6px;padding:4px 7px;border-radius:6px;background:rgba(0,0,0,.72);color:#ffffff;font:11px/1.2 system-ui,sans-serif">Photo : Steven Lek · CC BY-SA 4.0</span></sc-if>
+</div>
+</sc-if>
+
+<sc-if value="{{ isEdi }}" hint-placeholder-val="{{ false }}">
+<div style="position:relative;overflow:hidden;width:100%;height:{{ h }};background:#292524">
+<img class="photo" src="../photos/edimbourg.jpg" alt="Édimbourg illuminée vue depuis Calton Hill" style="display:block;width:100%;height:100%;object-fit:cover;object-position:center">
+<sc-if value="{{ showCredit }}" hint-placeholder-val="{{ true }}"><span style="position:absolute;right:6px;bottom:6px;padding:4px 7px;border-radius:6px;background:rgba(0,0,0,.72);color:#ffffff;font:11px/1.2 system-ui,sans-serif">Photo : Giuseppe Milo · CC BY 3.0</span></sc-if>
+</div>
+</sc-if>
+
+<sc-if value="{{ isHay }}" hint-placeholder-val="{{ false }}">
+<div style="position:relative;overflow:hidden;width:100%;height:{{ h }};background:#292524">
+<img class="photo" src="../photos/hay.jpg" alt="Lion Street et ses façades à Hay-on-Wye" style="display:block;width:100%;height:100%;object-fit:cover;object-position:center">
+<sc-if value="{{ showCredit }}" hint-placeholder-val="{{ true }}"><span style="position:absolute;right:6px;bottom:6px;padding:4px 7px;border-radius:6px;background:rgba(0,0,0,.72);color:#ffffff;font:11px/1.2 system-ui,sans-serif">Photo : Philip Pankhurst · CC BY-SA 2.0</span></sc-if>
+</div>
+</sc-if>
+
+<sc-if value="{{ isMont }}" hint-placeholder-val="{{ false }}">
+<div style="position:relative;overflow:hidden;width:100%;height:{{ h }};background:#292524">
+<img class="photo" src="../photos/montolieu.jpg" alt="Le village de Montolieu et son clocher au-dessus de la végétation" style="display:block;width:100%;height:100%;object-fit:cover;object-position:center 40%">
+<sc-if value="{{ showCredit }}" hint-placeholder-val="{{ true }}"><span style="position:absolute;right:6px;bottom:6px;padding:4px 7px;border-radius:6px;background:rgba(0,0,0,.72);color:#ffffff;font:11px/1.2 system-ui,sans-serif">Photo : FrDr · CC BY-SA 4.0</span></sc-if>
+</div>
+</sc-if>
+
+<sc-if value="{{ isSs }}" hint-placeholder-val="{{ false }}">
+<div style="position:relative;overflow:hidden;width:100%;height:{{ h }};background:#292524">
+<img class="photo" src="../photos/sansebastian.jpg" alt="La baie de Saint-Sébastien dans la lumière du soir" style="display:block;width:100%;height:100%;object-fit:cover;object-position:center">
+<sc-if value="{{ showCredit }}" hint-placeholder-val="{{ true }}"><span style="position:absolute;right:6px;bottom:6px;padding:4px 7px;border-radius:6px;background:rgba(0,0,0,.72);color:#ffffff;font:11px/1.2 system-ui,sans-serif">Photo : Phillip Maiwald · CC BY-SA 3.0</span></sc-if>
+</div>
+</sc-if>
+
+<sc-if value="{{ isBologne }}" hint-placeholder-val="{{ false }}">
+<div style="position:relative;overflow:hidden;width:100%;height:{{ h }};background:#292524">
+<img class="photo" src="../photos/bologne.jpg" alt="Les toits et les tours de Bologne" style="display:block;width:100%;height:100%;object-fit:cover;object-position:center 40%">
+<sc-if value="{{ showCredit }}" hint-placeholder-val="{{ true }}"><span style="position:absolute;right:6px;bottom:6px;padding:4px 7px;border-radius:6px;background:rgba(0,0,0,.72);color:#ffffff;font:11px/1.2 system-ui,sans-serif">Photo : Armin Kleiner · CC BY-SA 4.0</span></sc-if>
+</div>
+</sc-if>
+
+<sc-if value="{{ isPalerme }}" hint-placeholder-val="{{ false }}">
+<div style="position:relative;overflow:hidden;width:100%;height:{{ h }};background:#292524">
+<img class="photo" src="../photos/palerme.jpg" alt="Un étal de fruits et légumes au marché Ballarò de Palerme" style="display:block;width:100%;height:100%;object-fit:cover;object-position:center 60%">
+<sc-if value="{{ showCredit }}" hint-placeholder-val="{{ true }}"><span style="position:absolute;right:6px;bottom:6px;padding:4px 7px;border-radius:6px;background:rgba(0,0,0,.72);color:#ffffff;font:11px/1.2 system-ui,sans-serif">Photo : Alessandro Cataldo · CC BY-SA 3.0</span></sc-if>
+</div>
+</sc-if>
+
+<sc-if value="{{ isMadere }}" hint-placeholder-val="{{ false }}">
+<div style="position:relative;overflow:hidden;width:100%;height:{{ h }};background:#292524">
+<img class="photo" src="../photos/madere.jpg" alt="Un sentier le long d'une levada à Madère" style="display:block;width:100%;height:100%;object-fit:cover;object-position:center">
+<sc-if value="{{ showCredit }}" hint-placeholder-val="{{ true }}"><span style="position:absolute;right:6px;bottom:6px;padding:4px 7px;border-radius:6px;background:rgba(0,0,0,.72);color:#ffffff;font:11px/1.2 system-ui,sans-serif">Photo : Mike Finn · CC BY 2.0</span></sc-if>
+</div>
+</sc-if>
+
+<sc-if value="{{ isDolo }}" hint-placeholder-val="{{ false }}">
+<div style="position:relative;overflow:hidden;width:100%;height:{{ h }};background:#292524">
+<img class="photo" src="../photos/dolomites.jpg" alt="Les Tre Cime di Lavaredo au-dessus des nuages" style="display:block;width:100%;height:100%;object-fit:cover;object-position:center">
+<sc-if value="{{ showCredit }}" hint-placeholder-val="{{ true }}"><span style="position:absolute;right:6px;bottom:6px;padding:4px 7px;border-radius:6px;background:rgba(0,0,0,.72);color:#ffffff;font:11px/1.2 system-ui,sans-serif">Photo : Wolfgang Moroder · CC BY-SA 3.0</span></sc-if>
+</div>
+</sc-if>
+
+<sc-if value="{{ isCorse }}" hint-placeholder-val="{{ false }}">
+<div style="position:relative;overflow:hidden;width:100%;height:{{ h }};background:#292524">
+<img class="photo" src="../photos/corse.jpg" alt="Les lacs de Melo et de Capitello en montagne corse" style="display:block;width:100%;height:100%;object-fit:cover;object-position:center 70%">
+<sc-if value="{{ showCredit }}" hint-placeholder-val="{{ true }}"><span style="position:absolute;right:6px;bottom:6px;padding:4px 7px;border-radius:6px;background:rgba(0,0,0,.72);color:#ffffff;font:11px/1.2 system-ui,sans-serif">Photo : Davric · CC BY-SA 4.0</span></sc-if>
+</div>
+</sc-if>
+
+<sc-if value="{{ isEriceira }}" hint-placeholder-val="{{ false }}">
+<div style="position:relative;overflow:hidden;width:100%;height:{{ h }};background:#292524">
+<img class="photo" src="../photos/ericeira.jpg" alt="La plage des pêcheurs à Ericeira" style="display:block;width:100%;height:100%;object-fit:cover;object-position:center 60%">
+<sc-if value="{{ showCredit }}" hint-placeholder-val="{{ true }}"><span style="position:absolute;right:6px;bottom:6px;padding:4px 7px;border-radius:6px;background:rgba(0,0,0,.72);color:#ffffff;font:11px/1.2 system-ui,sans-serif">Photo : GualdimG · CC BY-SA 4.0</span></sc-if>
+</div>
+</sc-if>
+
+<sc-if value="{{ isHossegor }}" hint-placeholder-val="{{ false }}">
+<div style="position:relative;overflow:hidden;width:100%;height:{{ h }};background:#292524">
+<img class="photo" src="../photos/hossegor.jpg" alt="La plage d'Hossegor et l'océan" style="display:block;width:100%;height:100%;object-fit:cover;object-position:center 65%">
+<sc-if value="{{ showCredit }}" hint-placeholder-val="{{ true }}"><span style="position:absolute;right:6px;bottom:6px;padding:4px 7px;border-radius:6px;background:rgba(0,0,0,.72);color:#ffffff;font:11px/1.2 system-ui,sans-serif">Photo : Remi Jouan · CC BY-SA 3.0</span></sc-if>
+</div>
+</sc-if>
+
+<sc-if value="{{ isTagh }}" hint-placeholder-val="{{ false }}">
+<div style="position:relative;overflow:hidden;width:100%;height:{{ h }};background:#292524">
+<img class="photo" src="../photos/taghazout.jpg" alt="Coucher de soleil sur la plage de Taghazout" style="display:block;width:100%;height:100%;object-fit:cover;object-position:center">
+<sc-if value="{{ showCredit }}" hint-placeholder-val="{{ true }}"><span style="position:absolute;right:6px;bottom:6px;padding:4px 7px;border-radius:6px;background:rgba(0,0,0,.72);color:#ffffff;font:11px/1.2 system-ui,sans-serif">Photo : Elyassini yassine · CC BY-SA 4.0</span></sc-if>
+</div>
+</sc-if>
+
+<sc-if value="{{ isLecture }}" hint-placeholder-val="{{ false }}">
+<svg viewBox="0 0 220 200" preserveAspectRatio="xMidYMid meet" style="display:block;width:100%;height:{{ h }}" role="img" aria-label="Illustration : un livre ouvert dont les pages s'envolent">
+<path class="page p1" d="M96 82q-14-34 16-50 8 26-4 50z" fill="#ede9fe"/><path class="page p2" d="M122 84q2-30 38-34-4 28-30 40z" fill="#c4b5fd"/><path class="page p3" d="M78 88q-30-8-34-40 30 4 42 30z" fill="#ddd6fe"/>
+<path d="M18 108q50-22 92 6 42-28 92-6v62q-50-18-92 10-42-28-92-10z" fill="#7c3aed"/>
+<path d="M28 100q46-18 82 10v60q-38-24-82-12z" fill="#faf7ff"/><path d="M192 100q-46-18-82 10v60q38-24 82-12z" fill="#f1ecff"/>
+<g stroke="#8b7bb8" stroke-width="3" fill="none" stroke-linecap="round"><path d="M42 114q28-6 54 8M42 128q28-6 54 8M42 142q28-6 54 8M178 114q-28-6-54 8M178 128q-28-6-54 8M178 142q-28-6-54 8"/></g>
+</svg>
+</sc-if>
+
+<sc-if value="{{ isTable }}" hint-placeholder-val="{{ false }}">
+<svg viewBox="0 0 220 200" preserveAspectRatio="xMidYMid meet" style="display:block;width:100%;height:{{ h }}" role="img" aria-label="Illustration : une assiette entre deux verres"><circle cx="110" cy="112" r="54" fill="#fef3c7"/><circle cx="110" cy="112" r="32" fill="#f59e0b"/><path class="page p1" d="M28 66h34q0 34-17 36-17-2-17-36zm15 36h4v52h-4zM158 66h34q0 34-17 36-17-2-17-36zm15 36h4v52h-4z" fill="#fbbf24"/></svg>
+</sc-if>
+
+<sc-if value="{{ isRando }}" hint-placeholder-val="{{ false }}">
+<svg viewBox="0 0 220 200" preserveAspectRatio="xMidYMid meet" style="display:block;width:100%;height:{{ h }}" role="img" aria-label="Illustration : deux sommets et un sentier"><circle class="sun" cx="160" cy="56" r="20" fill="#fde68a"/><path d="M14 168 82 62l68 106z" fill="#34d399"/><path d="M86 168 148 86l60 82z" fill="#059669"/><path d="M46 178q50-12 34-34t8-42" stroke="#ffffff" stroke-width="4" stroke-dasharray="6 8" fill="none"/></svg>
+</sc-if>
+
+<sc-if value="{{ isSurf }}" hint-placeholder-val="{{ false }}">
+<svg viewBox="0 0 220 200" preserveAspectRatio="xMidYMid meet" style="display:block;width:100%;height:{{ h }}" role="img" aria-label="Illustration : une vague sous le soleil"><circle class="sun" cx="160" cy="58" r="22" fill="#fde68a"/><path class="page p2" d="M14 152q30-86 100-72 30 8 28 34-28-20-46 4t20 34q40 12 90-14v38H14z" fill="#38bdf8"/><path d="M14 172q50-20 96 0t96 0v12H14z" fill="#bae6fd"/></svg>
+</sc-if>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"scene":{"editor":"enum","options":["lisbonne","edi","hay","mont","sansebastian","bologne","palerme","madere","dolomites","corse","ericeira","hossegor","taghazout","lecture","table","rando","surf"],"default":"edi"},"h":{"editor":null},"credit":{"editor":null},"$preview":{"width":350,"height":200}}'>
+class Component extends DCLogic {
+  renderVals() {
+    const s = this.props.scene ?? 'edi';
+    return { h: this.props.h ?? '200px', showCredit: this.props.credit !== 'non', isLisbonne: s === 'lisbonne', isEdi: s === 'edi', isHay: s === 'hay', isMont: s === 'mont', isSs: s === 'sansebastian', isBologne: s === 'bologne', isPalerme: s === 'palerme', isMadere: s === 'madere', isDolo: s === 'dolomites', isCorse: s === 'corse', isEriceira: s === 'ericeira', isHossegor: s === 'hossegor', isTagh: s === 'taghazout', isLecture: s === 'lecture', isTable: s === 'table', isRando: s === 'rando', isSurf: s === 'surf' };
+  }
+}
+</script>
+</body>
+</html>

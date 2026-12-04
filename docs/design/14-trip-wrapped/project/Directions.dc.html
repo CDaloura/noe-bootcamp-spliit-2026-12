@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Trois directions</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>body{margin:0}a{color:#047857}a:hover{color:#065f46}</style>
+</helmet>
+<div style="width:1180px;height:844px;box-sizing:border-box;padding:40px;background:#f4f4f5;color:#09090b;font-family:system-ui,-apple-system,'Segoe UI',sans-serif;display:flex;flex-direction:column;gap:24px">
+<h1 style="margin:0;font-size:32px">Trois façons de faire revenir le groupe</h1>
+<div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;flex:1">
+
+<div style="background:#0c0a09;color:#fafaf9;border-radius:24px;padding:28px;display:flex;flex-direction:column;gap:18px">
+<div style="font-size:14px;color:#34d399;font-weight:700">A · Le récap en stories (prototypé)</div>
+<h2 style="margin:0;font-size:26px">Un moment à capturer</h2>
+<div style="font-size:72px;font-weight:800;color:#34d399;margin-top:40px">1 284 €</div>
+<div style="font-size:18px">4 jours, 4 amis, 23 dépenses.</div>
+<div style="flex:1"></div>
+<div style="font-size:15px;line-height:1.5;color:#d6d3d1">Fort : l'émotion et le partage dans la conversation du groupe.<br><br>Risque : vu une fois, puis oublié s'il ne mène nulle part.</div>
+</div>
+
+<div style="background:#ffffff;border-radius:24px;padding:28px;display:flex;flex-direction:column;gap:18px">
+<div style="font-size:14px;color:#047857;font-weight:700">B · Le carnet de passion</div>
+<h2 style="margin:0;font-size:26px">Les villes lues ensemble</h2>
+<div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:20px">
+<div style="height:120px;border-radius:60px;border:4px double #047857;color:#047857;display:flex;align-items:center;justify-content:center;font-weight:800;transform:rotate(-8deg)">Lisbonne</div>
+<div style="height:120px;border-radius:60px;border:3px dashed #71717a;color:#52525b;display:flex;align-items:center;justify-content:center">Étape 2</div>
+<div style="height:120px;border-radius:60px;border:3px dashed #71717a;color:#52525b;display:flex;align-items:center;justify-content:center">Étape 3</div>
+<div style="height:120px;border-radius:60px;border:3px dashed #71717a;color:#52525b;display:flex;align-items:center;justify-content:center">Étape 4</div>
+</div>
+<div style="flex:1"></div>
+<div style="font-size:15px;line-height:1.5;color:#3f3f46">Fort : le groupe a une valeur qui grandit, donc on le garde.<br><br>Risque : des cases vides pendant un an peuvent ressembler à un reproche.</div>
+</div>
+
+<div style="background:#ecfdf5;border-radius:24px;padding:28px;display:flex;flex-direction:column;gap:18px">
+<div style="font-size:14px;color:#047857;font-weight:700">C · Le prochain cap</div>
+<h2 style="margin:0;font-size:26px">Un vote qui attend des réponses</h2>
+<div style="background:#ffffff;border-radius:16px;padding:18px;display:flex;justify-content:space-between;margin-top:20px"><strong>Édimbourg</strong><span>2 voix</span></div>
+<div style="background:#ffffff;border-radius:16px;padding:18px;display:flex;justify-content:space-between"><strong>Hay-on-Wye</strong><span>1 voix</span></div>
+<div style="background:#ffffff;border-radius:16px;padding:18px;display:flex;justify-content:space-between"><strong>Montolieu</strong><span>0 voix</span></div>
+<div style="flex:1"></div>
+<div style="font-size:15px;line-height:1.5;color:#3f3f46">Fort : chaque ami a une raison précise de rouvrir le lien.<br><br>Risque : demande de stocker les votes, donc un travail côté serveur.</div>
+</div>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1180,"height":844}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>
