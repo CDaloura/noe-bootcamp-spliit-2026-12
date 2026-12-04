@@ -463,5 +463,98 @@
     "other": {
       "heading": "Autres devises"
     }
+  },
+  "Passion": {
+    "title": "Notre truc",
+    "description": "Qu’est-ce que ce groupe aime faire ensemble ? Choisissez, et voyez où cela peut vous mener.",
+    "entry": {
+      "title": "Le prochain voyage",
+      "description": "Trouvez ce que vous aimez tous, et un endroit pour le vivre.",
+      "cta": "Trouver notre truc"
+    },
+    "next": {
+      "title": "On repart où ?",
+      "description": "Choisissez une envie, puis votre destination préférée."
+    },
+    "moodLabel": "Envie",
+    "moods": {
+      "lively": "Animé",
+      "nature": "Au vert",
+      "quiet": "Au calme"
+    },
+    "pickShort": "J’ai envie",
+    "pickedShort": "Mon choix",
+    "pick": "Choisir {name}",
+    "picked": "{name} est votre choix, appuyez pour le retirer",
+    "deviceOnly": "Enregistré sur cet appareil seulement : le reste du groupe ne le voit pas encore.",
+    "photoCredit": "Photo : {author} · {license}",
+    "passions": {
+      "reading": {
+        "label": "La lecture",
+        "why": "Des librairies le jour, des pages à voix haute le soir."
+      },
+      "food": {
+        "label": "La table",
+        "why": "Les meilleurs moments se passent à table."
+      },
+      "hiking": {
+        "label": "La rando",
+        "why": "Marcher ensemble, et raconter la journée le soir."
+      },
+      "surf": {
+        "label": "La glisse",
+        "why": "Des vagues le matin, des grillades le soir."
+      }
+    },
+    "destinations": {
+      "edinburgh": {
+        "name": "Édimbourg",
+        "hook": "Sur les pas des romanciers, rue après rue."
+      },
+      "hay-on-wye": {
+        "name": "Hay-on-Wye",
+        "hook": "Un village gallois de librairies, entre les collines."
+      },
+      "montolieu": {
+        "name": "Montolieu",
+        "hook": "Le village du livre, dans l’Aude."
+      },
+      "palermo": {
+        "name": "Palerme",
+        "hook": "Goûter la ville de marché en marché."
+      },
+      "san-sebastian": {
+        "name": "Saint-Sébastien",
+        "hook": "Des pintxos, puis une balade le long de la baie."
+      },
+      "bologna": {
+        "name": "Bologne",
+        "hook": "Un atelier pâtes, puis le marché."
+      },
+      "corsica": {
+        "name": "La Corse",
+        "hook": "Un tronçon du GR20 entre les lacs de montagne."
+      },
+      "madeira": {
+        "name": "Madère",
+        "hook": "Des sentiers au fil des levadas."
+      },
+      "dolomites": {
+        "name": "Les Dolomites",
+        "hook": "De refuge en refuge."
+      },
+      "ericeira": {
+        "name": "Ericeira",
+        "hook": "Des cours de surf près de Lisbonne."
+      },
+      "hossegor": {
+        "name": "Hossegor",
+        "hook": "De grandes plages sur l’Atlantique et la pinède."
+      },
+      "taghazout": {
+        "name": "Taghazout",
+        "hook": "Le soleil hors saison sur la côte marocaine."
+      }
+    }
   }
 }

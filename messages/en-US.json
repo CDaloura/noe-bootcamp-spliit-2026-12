@@ -567,5 +567,98 @@
     "updateTitle": "Update available",
     "updateDescription": "A new version of Spliit is available.",
     "reload": "Reload"
+  },
+  "Passion": {
+    "title": "Our thing",
+    "description": "What does this group love doing together? Pick it and see where it could take you next.",
+    "entry": {
+      "title": "The next trip",
+      "description": "Find what you all love doing, and a place to go for it.",
+      "cta": "Find our thing"
+    },
+    "next": {
+      "title": "Where next?",
+      "description": "Choose a mood, then your favourite place."
+    },
+    "moodLabel": "Mood",
+    "moods": {
+      "lively": "Lively",
+      "nature": "Outdoors",
+      "quiet": "Quiet"
+    },
+    "pickShort": "I want this one",
+    "pickedShort": "My pick",
+    "pick": "Pick {name}",
+    "picked": "{name} is your pick, press to remove it",
+    "deviceOnly": "Saved on this device only: the rest of the group does not see it yet.",
+    "photoCredit": "Photo: {author} · {license}",
+    "passions": {
+      "reading": {
+        "label": "Reading",
+        "why": "Bookshops by day, pages read aloud by night."
+      },
+      "food": {
+        "label": "Food",
+        "why": "The best moments happen around a table."
+      },
+      "hiking": {
+        "label": "Hiking",
+        "why": "Walk together, then tell the day over dinner."
+      },
+      "surf": {
+        "label": "Surfing",
+        "why": "Waves in the morning, a grill in the evening."
+      }
+    },
+    "destinations": {
+      "edinburgh": {
+        "name": "Edinburgh",
+        "hook": "Follow novelists street by street."
+      },
+      "hay-on-wye": {
+        "name": "Hay-on-Wye",
+        "hook": "A Welsh town of bookshops among the hills."
+      },
+      "montolieu": {
+        "name": "Montolieu",
+        "hook": "A village of books in southern France."
+      },
+      "palermo": {
+        "name": "Palermo",
+        "hook": "Eat your way through the street markets."
+      },
+      "san-sebastian": {
+        "name": "San Sebastián",
+        "hook": "Pintxos, then a walk along the bay."
+      },
+      "bologna": {
+        "name": "Bologna",
+        "hook": "A pasta workshop, then the market."
+      },
+      "corsica": {
+        "name": "Corsica",
+        "hook": "A stretch of the GR20 between mountain lakes."
+      },
+      "madeira": {
+        "name": "Madeira",
+        "hook": "Paths that follow the levada water channels."
+      },
+      "dolomites": {
+        "name": "The Dolomites",
+        "hook": "From mountain hut to mountain hut."
+      },
+      "ericeira": {
+        "name": "Ericeira",
+        "hook": "Surf lessons a short ride from Lisbon."
+      },
+      "hossegor": {
+        "name": "Hossegor",
+        "hook": "Long Atlantic beaches and pine woods."
+      },
+      "taghazout": {
+        "name": "Taghazout",
+        "hook": "Off-season sun on the Moroccan coast."
+      }
+    }
   }
 }

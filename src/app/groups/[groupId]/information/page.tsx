@@ -1,4 +1,5 @@
 import GroupInformation from '@/app/groups/[groupId]/information/group-information'
+import { PassionEntryCard } from '@/app/groups/[groupId]/passion/passion-entry-card'
 import { getTranslations } from 'next-intl/server'
 
 export async function generateMetadata() {
@@ -15,5 +16,10 @@ export default async function InformationPage({
   params: Promise<{ groupId: string }>
 }) {
   const { groupId } = await params
-  return <GroupInformation groupId={groupId} />
+  return (
+    <>
+      <GroupInformation groupId={groupId} />
+      <PassionEntryCard groupId={groupId} />
+    </>
+  )
 }

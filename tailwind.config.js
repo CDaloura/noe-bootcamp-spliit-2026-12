@@ -57,6 +57,15 @@ module.exports = {
         sm: 'calc(var(--radius) - 4px)',
       },
       keyframes: {
+        stamp: {
+          '0%': { opacity: '0', transform: 'scale(1.4) rotate(-8deg)' },
+          '60%': { opacity: '1', transform: 'scale(0.97) rotate(1deg)' },
+          '100%': { opacity: '1', transform: 'none' },
+        },
+        kenburns: {
+          from: { transform: 'scale(1.18)' },
+          to: { transform: 'scale(1)' },
+        },
         'accordion-down': {
           from: { height: 0 },
           to: { height: 'var(--radix-accordion-content-height)' },
@@ -67,6 +76,8 @@ module.exports = {
         },
       },
       animation: {
+        stamp: 'stamp 0.6s cubic-bezier(0.2, 0.8, 0.2, 1) both',
+        kenburns: 'kenburns 7s cubic-bezier(0.2, 0.6, 0.2, 1) both',
         'accordion-down': 'accordion-down 0.2s ease-out',
         'accordion-up': 'accordion-up 0.2s ease-out',
       },
